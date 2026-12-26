@@ -1,0 +1,24 @@
+cff-version: "1.2.0"
+message: "If you use SS3D-FMamba in your research, please cite the manuscript below."
+type: software
+title: "SS3D-FMamba"
+authors:
+  - name: "SS3D-FMamba contributors"
+# The software license applies to the source code. See weights/LICENSE for pretrained weights.
+license: "GPL-3.0-only"
+preferred-citation:
+  type: unpublished
+  title: "SS3D-FMamba: A Spatial-Spectral 3D Mamba Framework for Remote Sensing Image Sharpening"
+  authors:
+    - family-names: "Yu"
+      given-names: "Haiyang"
+    - family-names: "Cao"
+      given-names: "Zi-Han"
+    - family-names: "Ding"
+      given-names: "Yiheng"
+    - family-names: "Deng"
+      given-names: "Liang-Jian"
+    - family-names: "Vivone"
+      given-names: "Gemine"
+  year: 2026
+  notes: "Unpublished manuscript."

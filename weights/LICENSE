@@ -1,0 +1,71 @@
+SS3D-FMamba Pretrained Weights License
+=====================================
+
+Version 1.0, 26 December 2026
+
+1. Scope
+
+This license applies to the following pretrained model parameters
+identified by the checksums in weights/SHA256SUMS.
+
+    WV3.pth          WorldView-3, epoch 140
+    Pavia.pth        Pavia, epoch 130
+    Botswana.pth     Botswana, epoch 130
+    WDC.pth          WDC, epoch 130
+
+In these terms, "Weights" means the listed parameters. "Adapted Weights"
+means parameter files derived from the Weights, including fine-tuned,
+merged, pruned, quantized and converted versions that retain any of the
+Weights or their modified values.
+
+2. Permission for noncommercial research and teaching
+
+To the extent of the rights they control, the rights holders grant you
+a worldwide, royalty-free, nonexclusive license to download, store, copy
+and use the Weights solely for noncommercial scientific research and
+teaching. You may run inference, reproduce experiments, evaluate models,
+fine-tune the Weights and use Adapted Weights for those same purposes.
+
+A use is noncommercial when it is not primarily intended for commercial
+advantage or monetary compensation. This license does not authorize
+commercial use, including integration into a commercial product or a
+paid inference service.
+
+3. Redistribution and additional permissions
+
+You must obtain separate permission from the relevant rights holders
+before redistributing the Weights or Adapted Weights. This includes
+sharing checkpoints, publishing a mirror or embedding parameters in
+software, containers or downloadable models. You may share a link to
+the official release so others can obtain their own copies.
+
+For commercial use, redistribution or other uses outside this grant,
+contact the project maintainers to request permission from the relevant
+rights holders.
+
+4. Research outputs and citation
+
+You may publish results of permitted research, including metrics,
+tables, figures and example output images, provided that they do not
+distribute the Weights or Adapted Weights and that you have the rights
+needed for the material you publish. Please cite the manuscript listed
+in CITATION.cff when reporting research that uses these Weights.
+
+5. Other rights
+
+The source code is governed by the GNU GPL version 3 in the repository
+root. This license places no conditions on the use of that code or on
+models trained independently without using the Weights. It grants no
+rights in any training or evaluation dataset, third-party code or
+trademarks. You are responsible for complying with applicable third-party
+terms. This license does not limit rights you have independently under
+applicable law or a separate grant.
+
+6. Disclaimer
+
+To the extent permitted by applicable law, the Weights are provided
+"as is", without warranties of any kind, including warranties of
+merchantability, fitness for a particular purpose or noninfringement.
+To the extent permitted by applicable law, the rights holders and
+contributors are not liable for any damages arising from the use of
+the Weights.
